@@ -1,4 +1,6 @@
-<img width="3024" height="1964" alt="image" src="https://github.com/user-attachments/assets/4eaaf80e-77a8-416e-9f59-20edda0dacad" /># AI Assistant - Production-Ready Streamlit Application
+<img width="3024" height="1964" alt="image" src="https://github.com/user-attachments/assets/4eaaf80e-77a8-416e-9f59-20edda0dacad" />
+
+# AI Assistant - Production-Ready Streamlit Application
 
 A professional, production-ready AI assistant web application built with Streamlit and Groq API. Features a clean two-column interface with advanced functionality, security measures, and performance optimizations.
 
